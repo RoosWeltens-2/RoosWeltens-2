@@ -1,16 +1,19 @@
-## Hi there 👋
+![Banner: Hi, ik ben Roos](banner.png)
 
-<!--
-**RoosWeltens-2/RoosWeltens-2** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Hi! 👋
 
-Here are some ideas to get you started:
+Ik ben Roos, student Digital Experience Design aan Thomas More.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Ik combineer UX/UI, visuele identiteit en front-end development
+om digitale ervaringen te maken die duidelijk, toegankelijk en
+visueel sterk zijn.
+
+### Waar ik graag mee bezig ben
+
+🎨 UX/UI & visueel ontwerp  
+💻 Front-end development  
+✨ Van eerste idee tot een uitgewerkt digitaal product
+
+### Bekijk mijn werk
+
+Ontdek mijn projecten op [roosweltens.be](https://roosweltens.be/).
