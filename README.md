@@ -1,4 +1,4 @@
-![Banner: Hi, ik ben Roos](roos-banner.svg)
+![Banner: Hi, ik ben Roos](roos-banner.png)
 
 ### 🌿 Leuk dat je hier bent!
 
