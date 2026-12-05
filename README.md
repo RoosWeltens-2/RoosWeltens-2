@@ -1,46 +1,69 @@
-<p align="center">
-  <img src="banner.png" alt="Hi, ik ben Roos — student Digital Experience Design" width="100%">
-</p>
+![Banner: Hi, ik ben Roos](banner.png)
 
-<h3 align="center">
-  Student Digital Experience Design • UX/UI & front-end
-</h3>
+### 🌿 Leuk dat je hier bent!
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Josefin+Sans&weight=600&size=22&duration=3000&pause=1200&color=315243&center=true&vCenter=true&width=600&lines=Van+idee+tot+digitale+ervaring;Ontwerpen+%C3%A9n+bouwen;Met+aandacht+voor+de+gebruiker" alt="Van idee tot digitale ervaring. Ontwerpen én bouwen. Met aandacht voor de gebruiker." />
-</p>
+Ik ben **Roos**, student Digital Experience Design aan Thomas More.
 
----
+Ik combineer UX/UI, visuele identiteit en front-end development
+om digitale ervaringen te maken die duidelijk, toegankelijk
+en visueel sterk zijn.
 
-### 🌿 Een beetje over mij
+Van de eerste schets tot een werkende website:
+ik ontdek graag hoe design en development samenkomen.
 
-```js
-const roos = {
-  opleiding: "Digital Experience Design @ Thomas More",
-  interesses: ["UX/UI", "visuele identiteit", "front-end"],
-  favorieteCombinatie: "design + code",
-  naastMijnScherm: ["zeilen", "creatief bezig zijn"],
-  portfolio: "roosweltens.be",
-};
-```
+<br>
 
-Ik vind het leuk om een idee stap voor stap uit te werken:
-van de eerste schets tot een digitale ervaring die fijn is om te gebruiken.
+### ✦ Dit doe ik graag
 
-### 🎨 Waar ik graag mee bezig ben
+🎨 **Ontwerpen**  
+Van eerste ideeën en wireframes tot visuele identiteiten en interfaces.
 
-**Ontwerpen** — ideeën, wireframes en interfaces uitwerken  
-**Bouwen** — ontwerpen omzetten naar werkende websites  
-**Ontdekken** — zoeken naar oplossingen die duidelijk en toegankelijk zijn
+💻 **Bouwen**  
+Ontwerpen tot leven brengen met front-end development.
 
-### 🧰 Een kijkje in mijn toolbox
+🔍 **Ontdekken**  
+Zoeken naar oplossingen die fijn en duidelijk zijn voor de gebruiker.
+
+<br>
+
+### 🧰 Languages & tools
+
+**Design & creatie**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,figma,git,github,postman,vscode" alt="HTML, CSS, JavaScript, Figma, Git, GitHub, Postman en VS Code" />
+  <img src="https://skillicons.dev/icons?i=figma,illustrator,photoshop,xd,blender,unity" alt="Figma, Illustrator, Photoshop, Adobe XD, Blender en Unity" />
 </p>
 
-### ✨ Ontdek mijn werk
+**Development**
 
-Benieuwd naar mijn projecten?
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,vue,tailwind,nodejs,express,php,cs,mysql,mongodb" alt="HTML, CSS, JavaScript, React, Vue, Tailwind CSS, Node.js, Express, PHP, C#, MySQL en MongoDB" />
+</p>
+
+**Andere tools**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,postman,bash" alt="Git, GitHub, Postman en Bash" />
+</p>
+
+<br>
+
+### 📊 Een kijkje in mijn GitHub
+
+<p>
+  <img src="https://github-readme-stats.vercel.app/api?username=RoosWeltens-2&show_icons=true&title_color=10291f&text_color=315243&icon_color=b8603f&bg_color=f2eadc&hide_border=true" alt="GitHub-statistieken van Roos" />
+</p>
+
+<p>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=RoosWeltens-2&layout=compact&title_color=10291f&text_color=315243&bg_color=f2eadc&hide_border=true" alt="Meest gebruikte programmeertalen van Roos op GitHub" />
+</p>
+
+<br>
+
+### ✨ Nieuwsgierig naar mijn werk?
+
+Op mijn portfolio ontdek je mijn projecten, van idee tot eindresultaat.
 
 [![Bekijk mijn portfolio](https://img.shields.io/badge/Bekijk_mijn_portfolio-10291f?style=for-the-badge)](https://roosweltens.be/)
+
+📩 Je kunt me bereiken via [hello@roosweltens.be](mailto:hello@roosweltens.be).
