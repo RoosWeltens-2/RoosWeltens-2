@@ -1,39 +1,46 @@
-![Banner: Hi, ik ben Roos](roos-banner.png)
+<p align="center">
+  <img src="banner.png" alt="Hi, ik ben Roos — student Digital Experience Design" width="100%">
+</p>
 
-### 🌿 Leuk dat je hier bent!
+<h3 align="center">
+  Student Digital Experience Design • UX/UI & front-end
+</h3>
 
-Ik ben **Roos**, student Digital Experience Design aan Thomas More.
-Ik hou ervan om ideeën om te zetten in digitale ervaringen die
-er goed uitzien én fijn zijn om te gebruiken.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Josefin+Sans&weight=600&size=22&duration=3000&pause=1200&color=315243&center=true&vCenter=true&width=600&lines=Van+idee+tot+digitale+ervaring;Ontwerpen+%C3%A9n+bouwen;Met+aandacht+voor+de+gebruiker" alt="Van idee tot digitale ervaring. Ontwerpen én bouwen. Met aandacht voor de gebruiker." />
+</p>
 
-Van de eerste schets tot de laatste regel code:
-ik ontdek graag hoe design en development samenkomen.
+---
 
-<br>
+### 🌿 Een beetje over mij
 
-### ✦ Dit doe ik graag
+```js
+const roos = {
+  opleiding: "Digital Experience Design @ Thomas More",
+  interesses: ["UX/UI", "visuele identiteit", "front-end"],
+  favorieteCombinatie: "design + code",
+  naastMijnScherm: ["zeilen", "creatief bezig zijn"],
+  portfolio: "roosweltens.be",
+};
+```
 
-🎨 **Ontwerpen**  
-Van eerste ideeën en wireframes tot visuele identiteiten en interfaces.
+Ik vind het leuk om een idee stap voor stap uit te werken:
+van de eerste schets tot een digitale ervaring die fijn is om te gebruiken.
 
-💻 **Bouwen**  
-Ontwerpen tot leven brengen met front-end development.
+### 🎨 Waar ik graag mee bezig ben
 
-🔍 **Ontdekken**  
-Onderzoeken hoe digitale ervaringen duidelijker en toegankelijker kunnen.
+**Ontwerpen** — ideeën, wireframes en interfaces uitwerken  
+**Bouwen** — ontwerpen omzetten naar werkende websites  
+**Ontdekken** — zoeken naar oplossingen die duidelijk en toegankelijk zijn
 
-<br>
+### 🧰 Een kijkje in mijn toolbox
 
-### 🧰 In mijn creatieve toolbox
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,figma,git,github,postman,vscode" alt="HTML, CSS, JavaScript, Figma, Git, GitHub, Postman en VS Code" />
+</p>
 
-![UX/UI](https://img.shields.io/badge/UX%2FUI-173B2A?style=for-the-badge)
-![Visual design](https://img.shields.io/badge/Visual%20design-BB6847?style=for-the-badge)
-![Front-end](https://img.shields.io/badge/Front--end-87967A?style=for-the-badge)
+### ✨ Ontdek mijn werk
 
-<br>
+Benieuwd naar mijn projecten?
 
-### ✨ Nieuwsgierig naar mijn werk?
-
-Op mijn portfolio ontdek je mijn projecten, van idee tot eindresultaat.
-
-[![Bekijk mijn portfolio](https://img.shields.io/badge/Bekijk_mijn_portfolio-173B2A?style=for-the-badge)](https://roosweltens.be/)
+[![Bekijk mijn portfolio](https://img.shields.io/badge/Bekijk_mijn_portfolio-10291f?style=for-the-badge)](https://roosweltens.be/)
