@@ -4144,18 +4144,6 @@
 
 	<g id="achtergrond">
 	<rect y="0" style="fill:#F2EADC;" width="1800" height="600"/>
-	
-		<radialGradient id="SVGID_1_" cx="686.5961" cy="441.2684" r="0.5" gradientTransform="matrix(760 0 0 -520 -521753 230049.5781)" gradientUnits="userSpaceOnUse">
-		<stop  offset="0" style="stop-color:#B9CDBB;stop-opacity:0.36"/>
-		<stop  offset="1" style="stop-color:#B9CDBB;stop-opacity:0"/>
-	</radialGradient>
-	<ellipse style="fill:url(#SVGID_1_);" cx="60" cy="590" rx="380" ry="260"/>
-	
-		<radialGradient id="SVGID_00000114047891335938465190000010530945671639293882_" cx="686.5961" cy="441.2684" r="0.5" gradientTransform="matrix(760 0 0 -520 -520083 229489.5781)" gradientUnits="userSpaceOnUse">
-		<stop  offset="0" style="stop-color:#B9CDBB;stop-opacity:0.36"/>
-		<stop  offset="1" style="stop-color:#B9CDBB;stop-opacity:0"/>
-	</radialGradient>
-	<ellipse style="fill:url(#SVGID_00000114047891335938465190000010530945671639293882_);" cx="1730" cy="30" rx="380" ry="260"/>
 </g>
 <g id="tekst">
 	<text transform="matrix(1 0 0 1 100 315)" style="fill:#10291F; font-family:'JosefinSans-Bold'; font-size:120px;">Hi, ik ben Roos</text>
