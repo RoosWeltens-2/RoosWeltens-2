@@ -51,11 +51,11 @@ Zoeken naar oplossingen die fijn en duidelijk zijn voor de gebruiker.
 ### 📊 Een kijkje in mijn GitHub
 
 <p>
-  <img src="https://github-readme-stats.vercel.app/api?username=RoosWeltens-2&show_icons=true&title_color=10291f&text_color=315243&icon_color=b8603f&bg_color=f2eadc&hide_border=true" alt="GitHub-statistieken van Roos" />
+  <img src="https://github-stats-extended.vercel.app/api?username=RoosWeltens-2&show_icons=true&title_color=10291f&text_color=315243&icon_color=b8603f&bg_color=f2eadc&hide_border=true" alt="GitHub-statistieken van Roos" />
 </p>
 
 <p>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=RoosWeltens-2&layout=compact&title_color=10291f&text_color=315243&bg_color=f2eadc&hide_border=true" alt="Meest gebruikte programmeertalen van Roos op GitHub" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs?username=RoosWeltens-2&layout=compact&title_color=10291f&text_color=315243&bg_color=f2eadc&hide_border=true" alt="Meest gebruikte programmeertalen van Roos op GitHub" />
 </p>
 
 <br>
